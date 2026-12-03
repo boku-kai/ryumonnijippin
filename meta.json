@@ -1,0 +1,1949 @@
+{
+ "id": "w019",
+ "repo": "ryumonnijippin",
+ "repository": "https://github.com/boku-kai/ryumonnijippin",
+ "title": "龍門二十品",
+ "writer": "",
+ "script": "楷書",
+ "era": "北魏",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1139403",
+   "title": "魏竜門二十品",
+   "year": 1942,
+   "source": "https://dl.ndl.go.jp/pid/1139403",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1139403/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1139403/images/002.jpg",
+     "thumb": "ndl/1139403/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000002",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      488,
+      515,
+      935,
+      1807
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/003-1.jpg",
+     "thumb": "ndl/1139403/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000003",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1948,
+      498,
+      939,
+      1804
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/003-2.jpg",
+     "thumb": "ndl/1139403/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000003",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      501,
+      569,
+      912,
+      1760
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/004-1.jpg",
+     "thumb": "ndl/1139403/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000004",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1979,
+      538,
+      925,
+      1773
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/004-2.jpg",
+     "thumb": "ndl/1139403/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000004",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      488,
+      545,
+      925,
+      1777
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/005-1.jpg",
+     "thumb": "ndl/1139403/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000005",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1999,
+      518,
+      919,
+      1787
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/005-2.jpg",
+     "thumb": "ndl/1139403/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000005",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      417,
+      448,
+      1010,
+      1932
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/006-1.jpg",
+     "thumb": "ndl/1139403/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000006",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2069,
+      508,
+      821,
+      1807
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/006-2.jpg",
+     "thumb": "ndl/1139403/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000006",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      417,
+      481,
+      946,
+      1905
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/007-1.jpg",
+     "thumb": "ndl/1139403/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000007",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2029,
+      464,
+      956,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/007-2.jpg",
+     "thumb": "ndl/1139403/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000007",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      421,
+      454,
+      969,
+      1938
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/008-1.jpg",
+     "thumb": "ndl/1139403/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000008",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2080,
+      528,
+      828,
+      1814
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/008-2.jpg",
+     "thumb": "ndl/1139403/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000008",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      485,
+      542,
+      818,
+      1787
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/009-1.jpg",
+     "thumb": "ndl/1139403/thumbs/009-1.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000009",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2069,
+      535,
+      831,
+      1797
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/009-2.jpg",
+     "thumb": "ndl/1139403/thumbs/009-2.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000009",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      481,
+      471,
+      831,
+      1827
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/010-1.jpg",
+     "thumb": "ndl/1139403/thumbs/010-1.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000010",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1921,
+      431,
+      959,
+      1958
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/010-2.jpg",
+     "thumb": "ndl/1139403/thumbs/010-2.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000010",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      498,
+      528,
+      814,
+      1797
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/011-1.jpg",
+     "thumb": "ndl/1139403/thumbs/011-1.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000011",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1989,
+      548,
+      818,
+      1783
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/011-2.jpg",
+     "thumb": "ndl/1139403/thumbs/011-2.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000011",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      431,
+      915,
+      976,
+      1477
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/012-1.jpg",
+     "thumb": "ndl/1139403/thumbs/012-1.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000012",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1905,
+      471,
+      962,
+      1928
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/012-2.jpg",
+     "thumb": "ndl/1139403/thumbs/012-2.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000012",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      427,
+      468,
+      989,
+      1905
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/013-1.jpg",
+     "thumb": "ndl/1139403/thumbs/013-1.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000013",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1861,
+      468,
+      956,
+      1921
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/013-2.jpg",
+     "thumb": "ndl/1139403/thumbs/013-2.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000013",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      458,
+      495,
+      942,
+      1894
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/014-1.jpg",
+     "thumb": "ndl/1139403/thumbs/014-1.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000014",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1915,
+      522,
+      962,
+      1884
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/014-2.jpg",
+     "thumb": "ndl/1139403/thumbs/014-2.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000014",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      458,
+      461,
+      912,
+      1925
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/015-1.jpg",
+     "thumb": "ndl/1139403/thumbs/015-1.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000015",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1942,
+      511,
+      966,
+      1888
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/015-2.jpg",
+     "thumb": "ndl/1139403/thumbs/015-2.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000015",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      431,
+      461,
+      976,
+      1871
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/016-1.jpg",
+     "thumb": "ndl/1139403/thumbs/016-1.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000016",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1918,
+      471,
+      979,
+      1921
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/016-2.jpg",
+     "thumb": "ndl/1139403/thumbs/016-2.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000016",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      441,
+      461,
+      976,
+      1921
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/017-1.jpg",
+     "thumb": "ndl/1139403/thumbs/017-1.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000017",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1962,
+      474,
+      983,
+      1928
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/017-2.jpg",
+     "thumb": "ndl/1139403/thumbs/017-2.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000017",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      431,
+      478,
+      1023,
+      1918
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/018-1.jpg",
+     "thumb": "ndl/1139403/thumbs/018-1.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000018",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2083,
+      552,
+      818,
+      1787
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/018-2.jpg",
+     "thumb": "ndl/1139403/thumbs/018-2.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000018",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      511,
+      545,
+      811,
+      1783
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/019-1.jpg",
+     "thumb": "ndl/1139403/thumbs/019-1.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000019",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1995,
+      471,
+      966,
+      1932
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/019-2.jpg",
+     "thumb": "ndl/1139403/thumbs/019-2.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000019",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      427,
+      454,
+      959,
+      1925
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/020-1.jpg",
+     "thumb": "ndl/1139403/thumbs/020-1.jpg",
+     "frame": 20,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000020",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1992,
+      451,
+      962,
+      1945
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/020-2.jpg",
+     "thumb": "ndl/1139403/thumbs/020-2.jpg",
+     "frame": 20,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000020",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      498,
+      505,
+      831,
+      1807
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/021-1.jpg",
+     "thumb": "ndl/1139403/thumbs/021-1.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000021",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2053,
+      528,
+      824,
+      1800
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/021-2.jpg",
+     "thumb": "ndl/1139403/thumbs/021-2.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000021",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      498,
+      532,
+      959,
+      1783
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/022-1.jpg",
+     "thumb": "ndl/1139403/thumbs/022-1.jpg",
+     "frame": 22,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000022",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1864,
+      464,
+      1087,
+      1938
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/022-2.jpg",
+     "thumb": "ndl/1139403/thumbs/022-2.jpg",
+     "frame": 22,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000022",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      505,
+      542,
+      935,
+      1780
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/023-1.jpg",
+     "thumb": "ndl/1139403/thumbs/023-1.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000023",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1948,
+      528,
+      919,
+      1787
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/023-2.jpg",
+     "thumb": "ndl/1139403/thumbs/023-2.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000023",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      434,
+      451,
+      1080,
+      1938
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/024-1.jpg",
+     "thumb": "ndl/1139403/thumbs/024-1.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000024",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1854,
+      451,
+      1087,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/024-2.jpg",
+     "thumb": "ndl/1139403/thumbs/024-2.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000024",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      495,
+      508,
+      942,
+      1800
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/025-1.jpg",
+     "thumb": "ndl/1139403/thumbs/025-1.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000025",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1861,
+      437,
+      1060,
+      1928
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/025-2.jpg",
+     "thumb": "ndl/1139403/thumbs/025-2.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000025",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      424,
+      474,
+      1067,
+      1918
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/026-1.jpg",
+     "thumb": "ndl/1139403/thumbs/026-1.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000026",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1831,
+      474,
+      1073,
+      1911
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/026-2.jpg",
+     "thumb": "ndl/1139403/thumbs/026-2.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000026",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      491,
+      535,
+      935,
+      1794
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/027-1.jpg",
+     "thumb": "ndl/1139403/thumbs/027-1.jpg",
+     "frame": 27,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000027",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1834,
+      441,
+      1073,
+      1932
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/027-2.jpg",
+     "thumb": "ndl/1139403/thumbs/027-2.jpg",
+     "frame": 27,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000027",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      427,
+      461,
+      1073,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/028-1.jpg",
+     "thumb": "ndl/1139403/thumbs/028-1.jpg",
+     "frame": 28,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000028",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1972,
+      525,
+      932,
+      1790
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/028-2.jpg",
+     "thumb": "ndl/1139403/thumbs/028-2.jpg",
+     "frame": 28,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000028",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      485,
+      522,
+      946,
+      1820
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/029-1.jpg",
+     "thumb": "ndl/1139403/thumbs/029-1.jpg",
+     "frame": 29,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000029",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1952,
+      518,
+      952,
+      1817
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/029-2.jpg",
+     "thumb": "ndl/1139403/thumbs/029-2.jpg",
+     "frame": 29,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000029",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      488,
+      528,
+      784,
+      1804
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/030-1.jpg",
+     "thumb": "ndl/1139403/thumbs/030-1.jpg",
+     "frame": 30,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000030",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2086,
+      518,
+      784,
+      1807
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/030-2.jpg",
+     "thumb": "ndl/1139403/thumbs/030-2.jpg",
+     "frame": 30,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000030",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      417,
+      454,
+      969,
+      1945
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/031-1.jpg",
+     "thumb": "ndl/1139403/thumbs/031-1.jpg",
+     "frame": 31,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000031",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2086,
+      498,
+      794,
+      1827
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/031-2.jpg",
+     "thumb": "ndl/1139403/thumbs/031-2.jpg",
+     "frame": 31,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000031",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      488,
+      538,
+      774,
+      1800
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/032-1.jpg",
+     "thumb": "ndl/1139403/thumbs/032-1.jpg",
+     "frame": 32,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000032",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2002,
+      437,
+      929,
+      1948
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/032-2.jpg",
+     "thumb": "ndl/1139403/thumbs/032-2.jpg",
+     "frame": 32,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000032",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      411,
+      481,
+      915,
+      1918
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/033-1.jpg",
+     "thumb": "ndl/1139403/thumbs/033-1.jpg",
+     "frame": 33,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000033",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1999,
+      458,
+      929,
+      1921
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/033-2.jpg",
+     "thumb": "ndl/1139403/thumbs/033-2.jpg",
+     "frame": 33,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000033",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      400,
+      474,
+      925,
+      1925
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/034-1.jpg",
+     "thumb": "ndl/1139403/thumbs/034-1.jpg",
+     "frame": 34,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000034",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1958,
+      461,
+      956,
+      1921
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/034-2.jpg",
+     "thumb": "ndl/1139403/thumbs/034-2.jpg",
+     "frame": 34,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000034",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      471,
+      555,
+      818,
+      1777
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/035-1.jpg",
+     "thumb": "ndl/1139403/thumbs/035-1.jpg",
+     "frame": 35,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000035",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2043,
+      542,
+      801,
+      1777
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/035-2.jpg",
+     "thumb": "ndl/1139403/thumbs/035-2.jpg",
+     "frame": 35,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000035",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      481,
+      572,
+      808,
+      1773
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/036-1.jpg",
+     "thumb": "ndl/1139403/thumbs/036-1.jpg",
+     "frame": 36,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000036",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1958,
+      485,
+      949,
+      1901
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/036-2.jpg",
+     "thumb": "ndl/1139403/thumbs/036-2.jpg",
+     "frame": 36,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000036",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      481,
+      562,
+      814,
+      1783
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/037-1.jpg",
+     "thumb": "ndl/1139403/thumbs/037-1.jpg",
+     "frame": 37,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000037",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1952,
+      481,
+      999,
+      1908
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/037-2.jpg",
+     "thumb": "ndl/1139403/thumbs/037-2.jpg",
+     "frame": 37,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000037",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      481,
+      612,
+      821,
+      1733
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/038-1.jpg",
+     "thumb": "ndl/1139403/thumbs/038-1.jpg",
+     "frame": 38,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000038",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1948,
+      464,
+      942,
+      1918
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/038-2.jpg",
+     "thumb": "ndl/1139403/thumbs/038-2.jpg",
+     "frame": 38,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000038",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      481,
+      548,
+      814,
+      1790
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/039-1.jpg",
+     "thumb": "ndl/1139403/thumbs/039-1.jpg",
+     "frame": 39,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000039",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1962,
+      464,
+      939,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/039-2.jpg",
+     "thumb": "ndl/1139403/thumbs/039-2.jpg",
+     "frame": 39,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000039",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      417,
+      606,
+      912,
+      1777
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/040-1.jpg",
+     "thumb": "ndl/1139403/thumbs/040-1.jpg",
+     "frame": 40,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000040",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1958,
+      458,
+      942,
+      1918
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/040-2.jpg",
+     "thumb": "ndl/1139403/thumbs/040-2.jpg",
+     "frame": 40,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000040",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      414,
+      474,
+      919,
+      1921
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/041-1.jpg",
+     "thumb": "ndl/1139403/thumbs/041-1.jpg",
+     "frame": 41,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000041",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2133,
+      458,
+      915,
+      1918
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/041-2.jpg",
+     "thumb": "ndl/1139403/thumbs/041-2.jpg",
+     "frame": 41,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000041",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      458,
+      495,
+      898,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/042-1.jpg",
+     "thumb": "ndl/1139403/thumbs/042-1.jpg",
+     "frame": 42,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000042",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2110,
+      474,
+      905,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/042-2.jpg",
+     "thumb": "ndl/1139403/thumbs/042-2.jpg",
+     "frame": 42,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000042",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      454,
+      485,
+      898,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/043-1.jpg",
+     "thumb": "ndl/1139403/thumbs/043-1.jpg",
+     "frame": 43,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000043",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2096,
+      461,
+      912,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/043-2.jpg",
+     "thumb": "ndl/1139403/thumbs/043-2.jpg",
+     "frame": 43,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000043",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      441,
+      478,
+      925,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/044-1.jpg",
+     "thumb": "ndl/1139403/thumbs/044-1.jpg",
+     "frame": 44,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000044",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2076,
+      464,
+      935,
+      1925
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/044-2.jpg",
+     "thumb": "ndl/1139403/thumbs/044-2.jpg",
+     "frame": 44,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000044",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      434,
+      495,
+      915,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/045-1.jpg",
+     "thumb": "ndl/1139403/thumbs/045-1.jpg",
+     "frame": 45,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000045",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2066,
+      481,
+      925,
+      1915
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/045-2.jpg",
+     "thumb": "ndl/1139403/thumbs/045-2.jpg",
+     "frame": 45,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000045",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      444,
+      478,
+      929,
+      1938
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/046-1.jpg",
+     "thumb": "ndl/1139403/thumbs/046-1.jpg",
+     "frame": 46,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000046",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2069,
+      448,
+      912,
+      1945
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/046-2.jpg",
+     "thumb": "ndl/1139403/thumbs/046-2.jpg",
+     "frame": 46,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000046",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      431,
+      471,
+      929,
+      1932
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/047-1.jpg",
+     "thumb": "ndl/1139403/thumbs/047-1.jpg",
+     "frame": 47,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000047",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2130,
+      500,
+      820,
+      1820
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/047-2.jpg",
+     "thumb": "ndl/1139403/thumbs/047-2.jpg",
+     "frame": 47,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000047",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      431,
+      478,
+      939,
+      1938
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/048-1.jpg",
+     "thumb": "ndl/1139403/thumbs/048-1.jpg",
+     "frame": 48,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000048",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2130,
+      490,
+      830,
+      1820
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/048-2.jpg",
+     "thumb": "ndl/1139403/thumbs/048-2.jpg",
+     "frame": 48,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000048",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      431,
+      464,
+      929,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/049-1.jpg",
+     "thumb": "ndl/1139403/thumbs/049-1.jpg",
+     "frame": 49,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000049",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2120,
+      490,
+      840,
+      1840
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/049-2.jpg",
+     "thumb": "ndl/1139403/thumbs/049-2.jpg",
+     "frame": 49,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000049",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      470,
+      520,
+      840,
+      1840
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/050-1.jpg",
+     "thumb": "ndl/1139403/thumbs/050-1.jpg",
+     "frame": 50,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000050",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2069,
+      468,
+      929,
+      1921
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/050-2.jpg",
+     "thumb": "ndl/1139403/thumbs/050-2.jpg",
+     "frame": 50,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000050",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      427,
+      491,
+      1114,
+      1911
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/051-1.jpg",
+     "thumb": "ndl/1139403/thumbs/051-1.jpg",
+     "frame": 51,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000051",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2076,
+      538,
+      939,
+      1790
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/051-2.jpg",
+     "thumb": "ndl/1139403/thumbs/051-2.jpg",
+     "frame": 51,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000051",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      515,
+      559,
+      922,
+      1783
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/052-1.jpg",
+     "thumb": "ndl/1139403/thumbs/052-1.jpg",
+     "frame": 52,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000052",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2022,
+      535,
+      932,
+      1794
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/052-2.jpg",
+     "thumb": "ndl/1139403/thumbs/052-2.jpg",
+     "frame": 52,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000052",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      495,
+      538,
+      929,
+      1783
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/053-1.jpg",
+     "thumb": "ndl/1139403/thumbs/053-1.jpg",
+     "frame": 53,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000053",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2039,
+      522,
+      925,
+      1794
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/053-2.jpg",
+     "thumb": "ndl/1139403/thumbs/053-2.jpg",
+     "frame": 53,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000053",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      511,
+      542,
+      909,
+      1783
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/054-1.jpg",
+     "thumb": "ndl/1139403/thumbs/054-1.jpg",
+     "frame": 54,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000054",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2049,
+      528,
+      919,
+      1787
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/054-2.jpg",
+     "thumb": "ndl/1139403/thumbs/054-2.jpg",
+     "frame": 54,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000054",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      505,
+      532,
+      915,
+      1800
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/055-1.jpg",
+     "thumb": "ndl/1139403/thumbs/055-1.jpg",
+     "frame": 55,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000055",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2056,
+      525,
+      905,
+      1794
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/055-2.jpg",
+     "thumb": "ndl/1139403/thumbs/055-2.jpg",
+     "frame": 55,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000055",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      448,
+      478,
+      1067,
+      1925
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/056-1.jpg",
+     "thumb": "ndl/1139403/thumbs/056-1.jpg",
+     "frame": 56,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000056",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      1992,
+      468,
+      1047,
+      1925
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/056-2.jpg",
+     "thumb": "ndl/1139403/thumbs/056-2.jpg",
+     "frame": 56,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000056",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      505,
+      548,
+      919,
+      1777
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/057-1.jpg",
+     "thumb": "ndl/1139403/thumbs/057-1.jpg",
+     "frame": 57,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000057",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2053,
+      528,
+      915,
+      1787
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/057-2.jpg",
+     "thumb": "ndl/1139403/thumbs/057-2.jpg",
+     "frame": 57,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000057",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      437,
+      471,
+      1020,
+      1932
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/058-1.jpg",
+     "thumb": "ndl/1139403/thumbs/058-1.jpg",
+     "frame": 58,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000058",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2103,
+      528,
+      868,
+      1800
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/058-2.jpg",
+     "thumb": "ndl/1139403/thumbs/058-2.jpg",
+     "frame": 58,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000058",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      407,
+      471,
+      983,
+      1901
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/059-1.jpg",
+     "thumb": "ndl/1139403/thumbs/059-1.jpg",
+     "frame": 59,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000059",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2059,
+      495,
+      983,
+      1908
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/059-2.jpg",
+     "thumb": "ndl/1139403/thumbs/059-2.jpg",
+     "frame": 59,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000059",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      491,
+      542,
+      855,
+      1787
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/060-1.jpg",
+     "thumb": "ndl/1139403/thumbs/060-1.jpg",
+     "frame": 60,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000060",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2106,
+      532,
+      855,
+      1807
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/060-2.jpg",
+     "thumb": "ndl/1139403/thumbs/060-2.jpg",
+     "frame": 60,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000060",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      508,
+      559,
+      831,
+      1767
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/061-1.jpg",
+     "thumb": "ndl/1139403/thumbs/061-1.jpg",
+     "frame": 61,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000061",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2117,
+      538,
+      845,
+      1777
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/061-2.jpg",
+     "thumb": "ndl/1139403/thumbs/061-2.jpg",
+     "frame": 61,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000061",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      481,
+      548,
+      845,
+      1770
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/062-1.jpg",
+     "thumb": "ndl/1139403/thumbs/062-1.jpg",
+     "frame": 62,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000062",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2123,
+      545,
+      835,
+      1777
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/062-2.jpg",
+     "thumb": "ndl/1139403/thumbs/062-2.jpg",
+     "frame": 62,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000062",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      505,
+      542,
+      841,
+      1773
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/063-1.jpg",
+     "thumb": "ndl/1139403/thumbs/063-1.jpg",
+     "frame": 63,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000063",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2080,
+      535,
+      865,
+      1777
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/063-2.jpg",
+     "thumb": "ndl/1139403/thumbs/063-2.jpg",
+     "frame": 63,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000063",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      394,
+      491,
+      993,
+      1921
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/064-1.jpg",
+     "thumb": "ndl/1139403/thumbs/064-1.jpg",
+     "frame": 64,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000064",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2093,
+      548,
+      851,
+      1787
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/064-2.jpg",
+     "thumb": "ndl/1139403/thumbs/064-2.jpg",
+     "frame": 64,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000064",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      397,
+      505,
+      983,
+      1888
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/065-1.jpg",
+     "thumb": "ndl/1139403/thumbs/065-1.jpg",
+     "frame": 65,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000065",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2096,
+      545,
+      841,
+      1760
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/065-2.jpg",
+     "thumb": "ndl/1139403/thumbs/065-2.jpg",
+     "frame": 65,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000065",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      380,
+      511,
+      946,
+      1901
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/066-1.jpg",
+     "thumb": "ndl/1139403/thumbs/066-1.jpg",
+     "frame": 66,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000066",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2043,
+      485,
+      969,
+      1898
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/066-2.jpg",
+     "thumb": "ndl/1139403/thumbs/066-2.jpg",
+     "frame": 66,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000066",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      377,
+      471,
+      959,
+      1928
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/067-1.jpg",
+     "thumb": "ndl/1139403/thumbs/067-1.jpg",
+     "frame": 67,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000067",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2096,
+      458,
+      919,
+      1918
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/067-2.jpg",
+     "thumb": "ndl/1139403/thumbs/067-2.jpg",
+     "frame": 67,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000067",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      380,
+      454,
+      932,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/068-1.jpg",
+     "thumb": "ndl/1139403/thumbs/068-1.jpg",
+     "frame": 68,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000068",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2100,
+      458,
+      915,
+      1918
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/068-2.jpg",
+     "thumb": "ndl/1139403/thumbs/068-2.jpg",
+     "frame": 68,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000068",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      374,
+      488,
+      915,
+      1908
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/069-1.jpg",
+     "thumb": "ndl/1139403/thumbs/069-1.jpg",
+     "frame": 69,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000069",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2117,
+      481,
+      905,
+      1898
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/069-2.jpg",
+     "thumb": "ndl/1139403/thumbs/069-2.jpg",
+     "frame": 69,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000069",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      387,
+      501,
+      919,
+      1905
+     ]
+    },
+    {
+     "file": "ndl/1139403/images/070.jpg",
+     "thumb": "ndl/1139403/thumbs/070.jpg",
+     "frame": 70,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139403/R0000070",
+     "width": 3365,
+     "height": 2756,
+     "rect": [
+      2181,
+      552,
+      774,
+      1770
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 1861,
+  "books": [
+   {
+    "book": "龍門二十品 (1942 年の複製)",
+    "year": "1942",
+    "source": "https://dl.ndl.go.jp/pid/1139403",
+    "holder": "国立国会図書館",
+    "count": 1861,
+    "scripts": {
+     "楷書": 1861
+    }
+   }
+  ]
+ }
+}
